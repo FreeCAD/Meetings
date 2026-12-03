@@ -31,3 +31,19 @@ Awesome work by @marcuspollio and company
 * If fixing that sounds like your idea of a good time, let's meet!
 
 
+6. **Making testing better** (Louis)
+
+* Testing is not great
+* Making it better, one step at a time
+    * Rendering tests with baselines
+    * (per-workbench?) Testing framework
+    * Automatic test discovery
+    * Using ctest as a unified runner
+    * XML-based interaction tests
+    * Coverage metrics
+
+7. **27.1 planning** (Louis)
+
+* What would you like to see for the next release?
+* What do you expect from a  *quality-focused* release?
+* What do you plan to work on?
