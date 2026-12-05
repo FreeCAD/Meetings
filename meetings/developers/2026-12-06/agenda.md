@@ -47,3 +47,12 @@ Awesome work by @marcuspollio and company
 * What would you like to see for the next release?
 * What do you expect from a  *quality-focused* release?
 * What do you plan to work on?
+
+8. **Developer documentation** (Flaviu)
+
+* [Website](https://www.freecad.org/dev/setup/build/) points to the [Wiki](https://wiki.freecad.org/Compile_on_Linux) points to the [developer handbook](https://freecad.github.io/DevelopersHandbook/gettingstarted/#pixi) points back to the website
+* In my opinion, developer docs should be self-contained in the main repo
+  * will make it easy to keep them up-to-date with releases
+  * including build environments, conventions, procedures
+* Delete existing pages or include a HUGE un-ignorable banner pointing people to CONTRIBUTING.md
+* Move the policy doc at CONTRIBUTING.md somewhere else and make CONTRIBUTING.md targeted towards contributors
