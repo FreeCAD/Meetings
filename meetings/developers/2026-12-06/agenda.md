@@ -54,5 +54,5 @@ Awesome work by @marcuspollio and company
 * In my opinion, developer docs should be self-contained in the main repo
   * will make it easy to keep them up-to-date with releases
   * including build environments, conventions, procedures
-* Delete existing pages or include a HUGE un-ignorable banner pointing people to CONTRIBUTING.md
+* Redirect existing pages or include a HUGE un-ignorable banner pointing people to CONTRIBUTING.md
 * Move the policy doc at CONTRIBUTING.md somewhere else and make CONTRIBUTING.md targeted towards contributors
