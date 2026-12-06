@@ -48,7 +48,7 @@ Links from the meeting chat:
 
 ## Decisions
 
-- The group agreed to fix all remaining blockers before creating the next Release Candidate, followed by a one-week testing period before the full release. *(review)*
+- The group agreed to fix all remaining blockers before creating the next Release Candidate, followed by a one-week testing period before the full release.
 
 ## Action items
 
