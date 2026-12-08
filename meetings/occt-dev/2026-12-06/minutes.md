@@ -17,14 +17,6 @@
 
 ## Topics
 
-### Contributor License Agreement (CLA) and legal considerations
-
-Louis discussed submitting a CLA for his contributions, clarifying that he contributes as an individual outside of his employment. Dmitrii explained the legal nuances regarding French employment law but confirmed that an electronic submission with personal details is sufficient. He provided a link to the discussion containing the form.
-
-Links from the meeting chat:
-
-- <https://github.com/Open-Cascade-SAS/OCCT/discussions/1645>
-
 ### OCCT test failures in the IR branch
 
 Louis reported test failures when running the latest OCCT-IR version, linking to a FreeCAD issue. Dmitrii noted that the IR branch is being prepared for a merge into master soon and suggested waiting for the new master branch to re-run tests, as the failures might be resolved or easier to diagnose then. Pieter agreed to wait until the merge is complete before investigating further.
@@ -86,7 +78,6 @@ None recorded.
 
 ## Action items
 
-- **Louis / @Lgt2x:** Submit the signed CLA form electronically via the contact form.
 - **Pieter:** Re-run OCCT tests on the new master branch after Dmitrii merges the IR branch (expected Monday or Tuesday).
 - **Louis / @Lgt2x:** Mark the meshing PR as ready for review so Dmitrii can apply final patches and merge it.
 - **GeeBee:** Re-test the fillet/thickness issue using the latest OCCT master or IR branch to verify results before submitting changes.
