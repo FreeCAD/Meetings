@@ -102,7 +102,7 @@ Chris explained that previous download statistics using Matomo were inaccurate, 
 - Proceed with tagging the FreeCAD 1.0 release immediately.
 - Table the discussion on funding the expressions parser refactor until Peter can attend a meeting.
 - Merge the trademark enforcement template letter pull request.
-- Migrate the forums to Discourse on December 12th. *(review)*
+- Migrate the forums to Discourse on December 12th.
 
 ## Action items
 
