@@ -93,13 +93,13 @@ Due to the upcoming holidays, the group discussed and agreed to cancel the next 
 
 ## Decisions
 
-- The group agreed to migrate email hosting to Migadu and proceed with the setup. *(review)*
+- The group agreed to migrate email hosting to Migadu and proceed with the setup.
 - The group agreed to cancel the next two meetings on December 24th and 31st.
 
 ## Action items
 
 - **Chris Hennes (@chennes):** Grant sliptonic admin access to the ERP Next instance.
-- **Chris Hennes (@chennes):** Set up the Migadu email hosting and handle the migration of existing mailboxes. *(review)*
+- **Chris Hennes (@chennes):** Set up the Migadu email hosting and handle the migration of existing mailboxes.
 - **Chris Hennes (@chennes):** Fix the empty calendar display issue on the FreeCAD website.
 - **Chris Hennes (@chennes):** Post the results of the Q4 2026 grants voting.
 - **Chris Hennes (@chennes):** Address trademark enforcement tasks.
@@ -107,5 +107,5 @@ Due to the upcoming holidays, the group discussed and agreed to cancel the next 
 
 ## Proposals and objections
 
-- **Chris Hennes (@chennes)** (proposal): I propose that we sign ourselves up for Megadu and give them the 54 bucks. *(review)*
+- **Chris Hennes (@chennes)** (proposal): I propose that we sign ourselves up for Migadu and give them the 54 bucks.
 - **Chris Hennes (@chennes)** (proposal): I'd propose we cancel next week's meeting.
